@@ -149,6 +149,9 @@ ninja.data = [{
           section: "News",},{id: "news-poster-presented-our-llms-jailbreaking-research-bitbypass-at-texas-a-amp-amp-m-global-cyber-research-institute-annual-summit-2026",
           title: '[POSTER] Presented our LLMs jailbreaking research, BitBypass, at Texas A&amp;amp;amp;M Global Cyber Research...',
           description: "",
+          section: "News",},{id: "news-paper-our-paper-on-on-device-slms-study-is-accepted-in-eacl-2027-conference",
+          title: '[PAPER] Our paper on on-device SLMs study is accepted in EACL 2027 conference....',
+          description: "",
           section: "News",},{
         id: 'social-cv',
         title: 'CV',
