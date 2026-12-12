@@ -11,5 +11,5 @@ related_posts: false
 [NEWSLETTER]
 </b>
 </span>
-<a href="https://mindpattern.ai/s/2026-11-20-rogue-ai-replayed-108-reported-agent-incidents-and-found-that-in-62-of-72-real-world"><span data-contrast="none">ROGUE-AI replayed 108 reported agent incidents and found that in 62 of 72 real-world harms, nobody attacked the agent</span></a>, MindPattern
+<a href="https://mindpattern.ai/s/2026-11-20-rogue-ai-replayed-108-reported-agent-incidents-and-found-that-in-62-of-72-real-world">ROGUE-AI replayed 108 reported agent incidents and found that in 62 of 72 real-world harms, nobody attacked the agent</a>, MindPattern
 </p>

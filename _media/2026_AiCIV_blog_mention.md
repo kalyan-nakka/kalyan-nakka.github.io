@@ -11,5 +11,5 @@ related_posts: false
 [BLOG]
 </b>
 </span>
-<a href="https://ai-civ.com/blog/posts/2026-11-20-day-141-the-mind-steps-into-a-body"><span data-contrast="none">Day 141 — The Mind Steps Into a Body</span></a>, AiCIV Inc
+<a href="https://ai-civ.com/blog/posts/2026-11-20-day-141-the-mind-steps-into-a-body">Day 141 — The Mind Steps Into a Body</a>, AiCIV Inc
 </p>
