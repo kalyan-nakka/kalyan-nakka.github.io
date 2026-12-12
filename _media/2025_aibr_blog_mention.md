@@ -11,5 +11,5 @@ related_posts: false
 [BLOG]
 </b>
 </span>
-<a href="https://aibr.jp/archives/18600">オンデバイスAIは壊れて悪用可能か？（Is On-Device AI Broken and Exploitable? Assessing the Trust and Ethics in Small Language Models）</a>, AI Benchmark Research (Japanese)
+<a href="https://aibr.jp/archives/18600">オンデバイスAIは壊れて悪用可能か？(Is On-Device AI Broken and Exploitable? Assessing the Trust and Ethics in Small Language Models)</a>, AI Benchmark Research (Japanese)
 </p>
