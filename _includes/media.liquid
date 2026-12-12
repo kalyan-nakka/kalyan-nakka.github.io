@@ -1,0 +1,29 @@
+<div class="news">
+  {% if site.media != blank %}
+    {% assign media_size = site.media | size %}
+    <div
+      class="table-responsive"
+      {% if include.limit and page.announcements.scrollable and media_size > 3 %}
+        style="max-height: 30vw; overflow-y: scroll; margin-bottom: 20px"
+      {% endif %}
+    >
+      <table class="table table-sm table-borderless">
+        {% assign media = site.media | reverse %}
+        {% for item in media %}
+          <tr>
+            <th scope="row" style="width: 20%">{{ item.date | date: '%b %d, %Y' }}</th>
+            <td>
+              {% if item.inline %}
+                {{ item.content | remove: '<p>' | remove: '</p>' | emojify }}
+              {% else %}
+                <a class="news-title" href="{{ item.url | relative_url }}">{{ item.title }}</a>
+              {% endif %}
+            </td>
+          </tr>
+        {% endfor %}
+      </table>
+    </div>
+  {% else %}
+    <p>No media coverage so far...</p>
+  {% endif %}
+</div>
